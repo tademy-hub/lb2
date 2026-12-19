@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+    color: #333;
+    line-height: 1.5;
+}
+
+header, footer {
+    background-color: #253747;
+    color: white;
+    padding: 20px;
+}
+
+header p {
+    margin: 4px 0 0;
+}
+
+main {
+    width: 75%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+h2 {
+    color: #253747;
+    margin-top: 0;
+}
+
+#about {
+    border-left: 5px solid #af3939;
+}
+
+#history {
+    display: flow-root;
+}
+
+.fact {
+    float: right;
+    position: relative;
+    margin: 10px 0 10px 18px;
+    padding: 24px 12px 12px;
+    width: 140px;
+    background-color: #edf2f6;
+    text-align: center;
+}
+
+.fact strong {
+    position: absolute;
+    top: -12px;
+    left: 12px;
+    background-color: #af3939;
+    color: white;
+    padding: 2px 10px;
+}
+
+.fact p {
+    margin: 0;
+}
+
+footer {
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 14px;
+    }
+
+    .fact {
+        float: none;
+        margin: 24px auto 10px;
+    }
+}
+.days label {
+    display: inline-block;
+    background-color: #edf2f6;
+    padding: 6px 10px;
+    margin: 4px 12px 4px 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.days input[type="checkbox"]:checked + label {
+    background-color: #246548;
+    color: white;
+}
+
+/* Перші сім блоків однакові, восьмий ширший. */
+.hall {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 574px;
+    gap: 12px 2%;
+}
+
+.hall div {
+    flex: 5 1 0;
+    height: 82px;
+    background-color: #ffcc00;
+}
+
+.hall div:nth-child(8) {
+    flex-grow: 7;
+}
+
+.hall div:first-child, .hall div:last-child {
+    background-color: #32cd32;
+}
+
+
+.hall div:last-child {
+    flex-basis: 100%;
+}
